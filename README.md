@@ -1,5 +1,5 @@
 # Real-time Edge Detection Viewer
-### Android + OpenCV-C++ + OpenGL Technical Assessment
+### Android + OpenCV-C++ + OpenGL Assessment + Web - RnD 
 
 ---
 
@@ -146,22 +146,5 @@ The application captures live camera frames, processes them using OpenCV's Canny
 - Monitor Logcat for detailed error messages and performance logs
 - Test on multiple device configurations for compatibility verification
 
-## 🎯 Technical Assessment Evaluation
-
-This project demonstrates proficiency in:
-
-✅ **Native Android Development** - Camera2 API integration and UI implementation  
-✅ **Computer Vision Processing** - Real-time OpenCV edge detection algorithms  
-✅ **Performance Optimization** - Efficient JNI usage and OpenGL rendering  
-✅ **Cross-platform Integration** - TypeScript web component development  
-✅ **Software Engineering** - Clean architecture and comprehensive documentation  
 
 
-## 🤝 Contributing
-
-This project was developed as part of a technical assessment. 
-For questions or suggestions regarding the implementation, please feel free to reach out or submit an issue.
-
----
-
-*Built with ❤️ for real-time computer vision processing*
